@@ -1,7 +1,9 @@
-export const Card = () => {
+export const Card = ({ children }) => {
   return (
     <div className="fn-card">
-      <div>Hello</div>
+      <div>
+        {children}
+      </div>
     </div>
   )
 }

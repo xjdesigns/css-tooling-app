@@ -13,6 +13,8 @@ import SlOption from '@shoelace-style/shoelace/dist/react/option/index.js'
 import SlSpinner from '@shoelace-style/shoelace/dist/react/spinner/index.js'
 import SlBadge from '@shoelace-style/shoelace/dist/react/badge/index.js'
 import SlAvatar from '@shoelace-style/shoelace/dist/react/avatar/index.js'
+import SlColorPicker from '@shoelace-style/shoelace/dist/react/color-picker/index.js'
+import SlCopyButton from '@shoelace-style/shoelace/dist/react/copy-button/index.js'
 
 export {
   SlButton,
@@ -29,5 +31,7 @@ export {
   SlOption,
   SlSpinner,
   SlBadge,
-  SlAvatar
+  SlAvatar,
+  SlColorPicker,
+  SlCopyButton
 }
