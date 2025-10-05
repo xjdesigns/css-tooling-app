@@ -202,7 +202,7 @@ img {
       width: 40px;
       height: 40px;
       background: var(--sl-color-primary-500);
-      animation: leftToRight 3s infinite var(--timing-func);
+      animation: leftToRight 3s infinite var(--play-state) var(--timing-func);
     }
   }
 }

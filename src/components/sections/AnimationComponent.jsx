@@ -1,24 +1,33 @@
+import { useState } from 'react'
+import { SlSwitch } from '../shoelace'
 import { Card } from '../card'
 
 export const AnimationComponent = () => {
+  const [pause, setPause] = useState(false)
+
+  const playState = pause ? 'pause' : 'running'
+
   return (
     <div className="fn-app-animation fn-grid-item">
-      <div className="fn-card-title">Animation Timing Function</div>
+      <div className="fn-card-title">
+        <SlSwitch onSlChange={ev => setPause(ev.target.checked)} />
+        Animation Timing Function
+      </div>
       <Card>
         <div className="fn-mg-bt">
-          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "ease" }}>
+          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "ease", '--play-state': playState }}>
             <div />
           </div>
-          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "ease-in" }}>
+          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "ease-in", '--play-state': playState  }}>
             <div />
           </div>
-          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "ease-out" }}>
+          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "ease-out", '--play-state': playState  }}>
             <div />
           </div>
-          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "ease-in-out" }}>
+          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "ease-in-out", '--play-state': playState  }}>
             <div />
           </div>
-          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "steps(5, end)" }}>
+          <div className="fn-anm fn-anm-ease" style={{ "--timing-func": "steps(5, end)", '--play-state': playState  }}>
             <div />
           </div>
         </div>
