@@ -3,14 +3,19 @@ import { SlSwitch } from '../shoelace'
 import { Card } from '../card'
 
 export const AnimationComponent = () => {
-  const [pause, setPause] = useState(false)
+  const [pause, setPause] = useState(true)
 
   const playState = pause ? 'pause' : 'running'
+
+  const handleState = (ev) => {
+    const checked = ev.target.checked
+    setPause(checked)
+  }
 
   return (
     <div className="fn-app-animation fn-grid-item">
       <div className="fn-card-title">
-        <SlSwitch onSlChange={ev => setPause(ev.target.checked)} />
+        <SlSwitch onSlChange={handleState} checked={pause} />
         Animation Timing Function
       </div>
       <Card>
